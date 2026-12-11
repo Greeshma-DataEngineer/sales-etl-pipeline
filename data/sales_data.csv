@@ -1,0 +1,7 @@
+order_id,customer,city,product,quantity,price,order_date
+101,Priya,Hyderabad,Laptop,1,55000,01-12-2026
+102,Rahul,Chennai,Mobile,2,15000,02-12-2026
+103,Sneha,Bangalore,Tablet,1,20000,03-12-2026
+104,Priya,Hyderabad,Mouse,3,500,04-12-2026
+105,Arun,Chennai,Keyboard,2,1200,05-12-2026
+106,Rahul,Chennai,Mobile,1,15000,06-12-2026
